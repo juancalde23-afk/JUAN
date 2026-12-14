@@ -78,7 +78,7 @@ function draw(){
 const d=D[cur],svg=$("#ch"),W=svg.clientWidth,H=svg.clientHeight,pl=58,pr=12,pt=20,pb=30;
 const days=d.days,roll=days.map((x,i)=>{let s=0,c=0;for(let j=Math.max(0,i-6);j<=i;j++){s+=days[j][1];c+=days[j][2]}return c?s/c:null});
 const mx=Math.max(...roll.filter(v=>v))*1.15,mc=Math.max(...days.map(x=>x[2]))*1.1;
-const X=i=>pl+i*(W-pl-pr)/(days.length-1),Y=v=>pt+(H-pt-pb)*(1-v/mx),bw=Math.max(3,(W-pl-pr)/days.length*0.6);
+const bw=Math.max(3,(W-pl-pr)/days.length*0.6),X=i=>pl+bw/2+4+i*(W-pl-pr-bw-4)/Math.max(1,days.length-1),Y=v=>pt+(H-pt-pb)*(1-v/mx);
 let g="";
 for(let t=0;t<=4;t++){const v=mx*t/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#24486e"/><text x="${pl-8}" y="${Y(v)+4}" fill="#9fb6cc" font-size="12" text-anchor="end">${m(v)}</text>`}
 days.forEach((x,i)=>{const h=(H-pt-pb)*x[2]/mc;g+=`<rect x="${X(i)-bw/2}" y="${H-pb-h}" width="${bw}" height="${h}" fill="#2f5d8a"><title>${x[0]}: ${x[2]} chats</title></rect>`;if(i%5==0||i==days.length-1)g+=`<text x="${X(i)}" y="${H-10}" fill="#9fb6cc" font-size="12" text-anchor="${i==days.length-1?'end':i==0?'start':'middle'}">${x[0].split('-').reverse().join('/')}</text>`});

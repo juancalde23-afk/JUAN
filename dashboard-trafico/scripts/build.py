@@ -9,6 +9,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+MESES_LARGOS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
 
@@ -51,17 +52,22 @@ def build_brand(raw, man):
             c += ch
         return s, c
 
-    # Gráfica: últimos 30 días
-    start = end - timedelta(days=29)
+    # Todo cuenta desde el 1 del mes en curso (mes de "ayer") hasta ayer
+    start = end.replace(day=1)
+    n = (end - start).days + 1
+    mes = MESES_LARGOS[end.month - 1]
     days = []
-    for i in range(30):
+    for i in range(n):
         d = start + timedelta(days=i)
         sp, ch = day(d)
         days.append([d.strftime("%m-%d"), sp, ch])
 
-    s30, c30 = window(end, 30)
+    s30, c30 = window(end, n)
     s7, c7 = window(end, 7)
-    sp7, cp7 = window(end - timedelta(days=7), 7)
+    # Comparación solo dentro del mes: últimos 7 días vs los días anteriores del mes
+    prev_end = end - timedelta(days=7)
+    prev_n = (prev_end - start).days + 1
+    sp7, cp7 = window(prev_end, prev_n) if prev_n > 0 else (0, 0)
     cpc30 = s30 / c30 if c30 else 0
     cpc7 = s7 / c7 if c7 else 0
     cpcp7 = sp7 / cp7 if cp7 else 0
@@ -84,24 +90,26 @@ def build_brand(raw, man):
     total_budget = sum(r[1] for r in budget)
 
     k = [
-        [millones(s30), "Inversión 30 días"],
-        [num(c30), "Chats 30 días"],
-        [pesos(cpc30), "Costo por chat 30 días"],
+        [millones(s30), f"Inversión {mes} (1–{end.day})"],
+        [num(c30), f"Chats {mes}"],
+        [pesos(cpc30), f"Costo por chat {mes}"],
     ]
     if delta is None:
         k.append([pesos(cpc7), f"Costo por chat {rango(end - timedelta(days=6), end)}"])
     else:
         k.append([pesos(cpc7), f"Costo por chat {rango(end - timedelta(days=6), end)}",
-                  f"{'+' if delta >= 0 else '−'}{abs(round(delta))} % vs 7 días antes",
+                  f"{'+' if delta >= 0 else '−'}{abs(round(delta))} % vs {rango(start, prev_end)}",
                   "up" if delta >= 0 else "dn"])
     k.append([pesos(total_budget), "Presupuesto diario activo hoy"])
 
-    # Semanas: 6 bloques de 7 días que terminan ayer
+    # Semanas del mes: bloques de 7 días desde el 1
     weeks = []
-    for w in range(5, -1, -1):
-        last = end - timedelta(days=7 * w)
-        s, c = window(last, 7)
-        weeks.append([rango(last - timedelta(days=6), last), s, c])
+    a = start
+    while a <= end:
+        z = min(a + timedelta(days=6), end)
+        s, c = window(z, (z - a).days + 1)
+        weeks.append([rango(a, z), s, c])
+        a = z + timedelta(days=1)
 
     # Anuncios: los de mayor gasto con chats, ordenados por costo por chat
     ads = []
@@ -116,17 +124,18 @@ def build_brand(raw, man):
     ads.sort(key=lambda r: r[1])
     ads = ads[:8]
 
-    lead = (f"{num(c30)} chats en los últimos 30 días a {pesos(cpc30)} cada uno. "
+    lead = (f"{num(c30)} chats en lo que va de {mes} a {pesos(cpc30)} cada uno. "
             f"Esta semana el chat costó {pesos(cpc7)}")
     if delta is not None:
-        lead += f", {'más caro' if delta >= 0 else 'más barato'} que la anterior ({'+' if delta >= 0 else '−'}{abs(round(delta))} %)."
+        lead += f", {'más caro' if delta >= 0 else 'más barato'} que en el periodo {rango(start, prev_end)} ({'+' if delta >= 0 else '−'}{abs(round(delta))} %)."
     else:
         lead += "."
     if man.get("nota"):
         lead += " " + man["nota"]
 
+    w1 = days[:7]
     trend = (f"La línea es el costo por chat promedio de 7 días. Hoy va en {pesos(cpc7)}; "
-             f"hace un mes iba en {pesos(sum(x[1] for x in days[:7]) / max(1, sum(x[2] for x in days[:7])))}.")
+             f"la primera semana de {mes} iba en {pesos(sum(x[1] for x in w1) / max(1, sum(x[2] for x in w1)))}.")
 
     return {
         "name": man["name"],
@@ -140,7 +149,7 @@ def build_brand(raw, man):
         "bnote": f"{pesos(total_budget)} al día en lo que está prendido hoy. Rosa: pruebas.",
         "budget": budget,
         "weeks": weeks,
-        "ads_note": f"Costo por chat, {rango(end - timedelta(days=29), end)}. Rosa: anuncios ya apagados.",
+        "ads_note": f"Costo por chat, {rango(start, end)}. Rosa: anuncios ya apagados.",
         "ads": ads,
         "until": end.isoformat(),
     }
@@ -154,7 +163,7 @@ def main():
         out[key] = build_brand(raw, man[key])
     end = date.fromisoformat(out["op"]["until"])
     fetched = end + timedelta(days=1)
-    out["footer"] = (f"Datos de Meta Ads (cuentas Operate 24 /2 y Láser house) hasta el {fecha(end)} de {end.year}, "
+    out["footer"] = (f"Datos de Meta Ads (cuentas Operate 24 /2 y Láser house) del 1 al {fecha(end)} de {end.year}, "
                      f"actualizados el {fecha(fetched)}. El tablero se actualiza solo cada mañana. "
                      f"El embudo sale del CRM y se actualiza a mano.")
     (ROOT / "public" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")

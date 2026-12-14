@@ -201,27 +201,15 @@
  "ads": [
   {
    "name": "ope - ad - 5",
-   "status": "PAUSED",
-   "spend": 914851,
-   "chats": 478
+   "status": "ACTIVE",
+   "spend": 527675,
+   "chats": 161
   },
   {
    "name": "ope - ad - 5",
-   "status": "ACTIVE",
-   "spend": 745335,
-   "chats": 216
-  },
-  {
-   "name": "ope_5_precio",
    "status": "PAUSED",
-   "spend": 353996,
-   "chats": 167
-  },
-  {
-   "name": "ope - ad - 3",
-   "status": "PAUSED",
-   "spend": 323878,
-   "chats": 430
+   "spend": 473868,
+   "chats": 284
   },
   {
    "name": "ope - ad - 5 · desde 10|12",
@@ -230,10 +218,10 @@
    "chats": 129
   },
   {
-   "name": "Promoción Black Operate_ Implantes 605 cc",
-   "status": "CAMPAIGN_PAUSED",
-   "spend": 75609,
-   "chats": 12
+   "name": "ope_5_precio",
+   "status": "PAUSED",
+   "spend": 255026,
+   "chats": 123
   },
   {
    "name": "ope_5_precio · desde 10|12",
@@ -242,34 +230,28 @@
    "chats": 33
   },
   {
-   "name": "ope - ad - 1",
+   "name": "Promoción Black Operate_ Implantes 605 cc",
    "status": "CAMPAIGN_PAUSED",
-   "spend": 59023,
-   "chats": 7
-  },
-  {
-   "name": "ope - ad - 4",
-   "status": "ACTIVE",
-   "spend": 42297,
+   "spend": 35975,
    "chats": 4
-  },
-  {
-   "name": "ope - ad - 2",
-   "status": "PAUSED",
-   "spend": 42137,
-   "chats": 10
-  },
-  {
-   "name": "ope_6_precio",
-   "status": "PAUSED",
-   "spend": 38687,
-   "chats": 18
   },
   {
    "name": "ope_4_precio · desde 10|12",
    "status": "ACTIVE",
    "spend": 33165,
    "chats": 19
+  },
+  {
+   "name": "ope - ad - 4",
+   "status": "ACTIVE",
+   "spend": 27523,
+   "chats": 2
+  },
+  {
+   "name": "ope_6_precio",
+   "status": "PAUSED",
+   "spend": 22881,
+   "chats": 9
   }
  ],
  "budgets": [

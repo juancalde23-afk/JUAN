@@ -207,8 +207,8 @@
   {
    "name": "07 Laser 20|11",
    "status": "PAUSED",
-   "spend": 626108,
-   "chats": 106
+   "spend": 302377,
+   "chats": 60
   },
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
@@ -217,52 +217,16 @@
    "chats": 56
   },
   {
-   "name": "por-que-la-cuchilla-te-irrita-la-piel",
-   "status": "PAUSED",
-   "spend": 178358,
-   "chats": 35
-  },
-  {
-   "name": "Girls",
-   "status": "CAMPAIGN_PAUSED",
-   "spend": 169757,
-   "chats": 26
-  },
-  {
    "name": "adios-cuchilla",
    "status": "CAMPAIGN_PAUSED",
    "spend": 166388,
    "chats": 33
   },
   {
-   "name": "por-que-el-laser-necesita-varias-sesiones",
+   "name": "por-que-la-cuchilla-te-irrita-la-piel",
    "status": "PAUSED",
-   "spend": 129806,
-   "chats": 22
-  },
-  {
-   "name": "Oferta Black Láser_ Depilación Full Bo",
-   "status": "ADSET_PAUSED",
-   "spend": 113166,
-   "chats": 4
-  },
-  {
-   "name": "VIDEO # 1",
-   "status": "PAUSED",
-   "spend": 87848,
-   "chats": 14
-  },
-  {
-   "name": "FINAL - Laser House promo",
-   "status": "PAUSED",
-   "spend": 63738,
-   "chats": 9
-  },
-  {
-   "name": "02 Laser 20|11",
-   "status": "ADSET_PAUSED",
-   "spend": 60564,
-   "chats": 7
+   "spend": 131026,
+   "chats": 27
   },
   {
    "name": "11 Laser Navidad",
@@ -271,10 +235,40 @@
    "chats": 7
   },
   {
-   "name": "REC l Así actúa el laser diodo l V1",
-   "status": "CAMPAIGN_PAUSED",
-   "spend": 32949,
+   "name": "VIDEO # 1",
+   "status": "PAUSED",
+   "spend": 52379,
+   "chats": 9
+  },
+  {
+   "name": "Oferta Black Láser_ Depilación Full Bo",
+   "status": "ADSET_PAUSED",
+   "spend": 44802,
    "chats": 0
+  },
+  {
+   "name": "FINAL - Laser House promo",
+   "status": "PAUSED",
+   "spend": 32799,
+   "chats": 5
+  },
+  {
+   "name": "FINAL - Laser House promo · sin financiación 10|12",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 30060,
+   "chats": 9
+  },
+  {
+   "name": "por-que-la-cuchilla-te-irrita-la-piel · sin financiación 10|12",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 24056,
+   "chats": 4
+  },
+  {
+   "name": "por-que-el-laser-necesita-varias-sesiones",
+   "status": "PAUSED",
+   "spend": 20199,
+   "chats": 4
   }
  ],
  "budgets": [

@@ -1,6 +1,6 @@
 # Tablero de tráfico Opérate + Laser House: actualización diaria
 
-Carpeta: `dashboard-trafico/` del repo. Todo lo que viene de Meta se regenera cada día; lo que no viene de Meta está en `manual.json`.
+Carpeta: `dashboard-trafico/` del repo. El tablero muestra SOLO el mes en curso (del 1 hasta ayer). Todo lo que viene de Meta se regenera cada día; lo que no viene de Meta está en `manual.json`.
 
 ## Pasos (lo hace la tarea programada cada mañana)
 
@@ -9,8 +9,8 @@ Carpeta: `dashboard-trafico/` del repo. Todo lo que viene de Meta se regenera ca
    - Laser House = `317977900636843` (Láser house) → `raw/lh.json`
 2. Por cada cuenta, llenar el JSON con este formato:
    - `fetched`: fecha de hoy (AAAA-MM-DD, hora Colombia). El tablero muestra hasta ayer.
-   - `daily`: nivel `ad_account`, campos `amount_spent` y `actions:onsite_conversion.messaging_conversation_started_7d`, `time_increment` "1", desde hace 45 días hasta ayer. Cada fila `{"date","spend","chats"}` (días sin fila = 0).
-   - `ads`: nivel `ad`, `date_preset` last_30d, campos `name, amount_spent, actions:onsite_conversion.messaging_conversation_started_7d, effective_status`, filtro `amount_spent > 30000`, orden `amount_spent_descending`, límite 12. Cada fila `{"name","status","spend","chats"}`.
+   - `daily`: nivel `ad_account`, campos `amount_spent` y `actions:onsite_conversion.messaging_conversation_started_7d`, `time_increment` "1", desde el día 1 del mes de ayer hasta ayer. Cada fila `{"date","spend","chats"}` (días sin fila = 0).
+   - `ads`: nivel `ad`, `time_range` del día 1 del mes de ayer hasta ayer, campos `name, amount_spent, actions:onsite_conversion.messaging_conversation_started_7d, effective_status`, filtro `amount_spent > 20000`, orden `amount_spent_descending`, límite 12. Cada fila `{"name","status","spend","chats"}`.
    - `budgets`: lo que está prendido hoy. Campañas ACTIVE con `daily_budget` (CBO) → `{"campaign", "adset": null, "daily_budget"}`. Para campañas sin `daily_budget` (ABO), los conjuntos ACTIVE con `daily_budget` → `{"campaign", "adset", "daily_budget"}`.
 3. `python3 -I scripts/build.py` → escribe `public/data.json` y `dist/tablero-un-archivo.html`.
 4. Publicar:
