@@ -1,0 +1,302 @@
+{
+ "account_id": "317977900636843",
+ "fetched": "2026-12-14",
+ "daily": [
+  {
+   "date": "2026-11-01",
+   "spend": 123175,
+   "chats": 20
+  },
+  {
+   "date": "2026-11-02",
+   "spend": 28455,
+   "chats": 6
+  },
+  {
+   "date": "2026-11-03",
+   "spend": 177471,
+   "chats": 31
+  },
+  {
+   "date": "2026-11-04",
+   "spend": 159173,
+   "chats": 30
+  },
+  {
+   "date": "2026-11-05",
+   "spend": 103962,
+   "chats": 11
+  },
+  {
+   "date": "2026-11-06",
+   "spend": 107217,
+   "chats": 9
+  },
+  {
+   "date": "2026-11-07",
+   "spend": 79932,
+   "chats": 9
+  },
+  {
+   "date": "2026-11-08",
+   "spend": 107035,
+   "chats": 13
+  },
+  {
+   "date": "2026-11-09",
+   "spend": 120082,
+   "chats": 12
+  },
+  {
+   "date": "2026-11-10",
+   "spend": 135337,
+   "chats": 13
+  },
+  {
+   "date": "2026-11-11",
+   "spend": 89832,
+   "chats": 15
+  },
+  {
+   "date": "2026-11-12",
+   "spend": 97029,
+   "chats": 4
+  },
+  {
+   "date": "2026-11-13",
+   "spend": 48787,
+   "chats": 4
+  },
+  {
+   "date": "2026-11-14",
+   "spend": 46389,
+   "chats": 5
+  },
+  {
+   "date": "2026-11-15",
+   "spend": 64530,
+   "chats": 7
+  },
+  {
+   "date": "2026-11-16",
+   "spend": 21682,
+   "chats": 2
+  },
+  {
+   "date": "2026-11-17",
+   "spend": 67694,
+   "chats": 8
+  },
+  {
+   "date": "2026-11-18",
+   "spend": 66917,
+   "chats": 9
+  },
+  {
+   "date": "2026-11-19",
+   "spend": 0,
+   "chats": 1
+  },
+  {
+   "date": "2026-11-21",
+   "spend": 64593,
+   "chats": 6
+  },
+  {
+   "date": "2026-11-23",
+   "spend": 143025,
+   "chats": 17
+  },
+  {
+   "date": "2026-11-24",
+   "spend": 85633,
+   "chats": 16
+  },
+  {
+   "date": "2026-11-25",
+   "spend": 105749,
+   "chats": 22
+  },
+  {
+   "date": "2026-11-26",
+   "spend": 105547,
+   "chats": 15
+  },
+  {
+   "date": "2026-11-27",
+   "spend": 97782,
+   "chats": 8
+  },
+  {
+   "date": "2026-11-28",
+   "spend": 59847,
+   "chats": 6
+  },
+  {
+   "date": "2026-11-30",
+   "spend": 188038,
+   "chats": 14
+  },
+  {
+   "date": "2026-12-01",
+   "spend": 166475,
+   "chats": 13
+  },
+  {
+   "date": "2026-12-02",
+   "spend": 91606,
+   "chats": 21
+  },
+  {
+   "date": "2026-12-03",
+   "spend": 83221,
+   "chats": 20
+  },
+  {
+   "date": "2026-12-04",
+   "spend": 60429,
+   "chats": 10
+  },
+  {
+   "date": "2026-12-05",
+   "spend": 71725,
+   "chats": 12
+  },
+  {
+   "date": "2026-12-06",
+   "spend": 102913,
+   "chats": 20
+  },
+  {
+   "date": "2026-12-07",
+   "spend": 110658,
+   "chats": 19
+  },
+  {
+   "date": "2026-12-08",
+   "spend": 103185,
+   "chats": 16
+  },
+  {
+   "date": "2026-12-09",
+   "spend": 131031,
+   "chats": 18
+  },
+  {
+   "date": "2026-12-10",
+   "spend": 103361,
+   "chats": 19
+  },
+  {
+   "date": "2026-12-11",
+   "spend": 70157,
+   "chats": 18
+  },
+  {
+   "date": "2026-12-12",
+   "spend": 81845,
+   "chats": 18
+  },
+  {
+   "date": "2026-12-13",
+   "spend": 103711,
+   "chats": 23
+  }
+ ],
+ "ads": [
+  {
+   "name": "07 Laser 20|11",
+   "status": "PAUSED",
+   "spend": 626108,
+   "chats": 106
+  },
+  {
+   "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
+   "status": "ACTIVE",
+   "spend": 277176,
+   "chats": 56
+  },
+  {
+   "name": "por-que-la-cuchilla-te-irrita-la-piel",
+   "status": "PAUSED",
+   "spend": 178358,
+   "chats": 35
+  },
+  {
+   "name": "Girls",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 169757,
+   "chats": 26
+  },
+  {
+   "name": "adios-cuchilla",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 166388,
+   "chats": 33
+  },
+  {
+   "name": "por-que-el-laser-necesita-varias-sesiones",
+   "status": "PAUSED",
+   "spend": 129806,
+   "chats": 22
+  },
+  {
+   "name": "Oferta Black Láser_ Depilación Full Bo",
+   "status": "ADSET_PAUSED",
+   "spend": 113166,
+   "chats": 4
+  },
+  {
+   "name": "VIDEO # 1",
+   "status": "PAUSED",
+   "spend": 87848,
+   "chats": 14
+  },
+  {
+   "name": "FINAL - Laser House promo",
+   "status": "PAUSED",
+   "spend": 63738,
+   "chats": 9
+  },
+  {
+   "name": "02 Laser 20|11",
+   "status": "ADSET_PAUSED",
+   "spend": 60564,
+   "chats": 7
+  },
+  {
+   "name": "11 Laser Navidad",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 53770,
+   "chats": 7
+  },
+  {
+   "name": "REC l Así actúa el laser diodo l V1",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 32949,
+   "chats": 0
+  }
+ ],
+ "budgets": [
+  {
+   "campaign": "Scaleum - Laser - ABO 21|11",
+   "adset": "DM Instagram mujeres 14|12",
+   "daily_budget": 10000
+  },
+  {
+   "campaign": "Scaleum - RMK WhatsApp - Laser - ABO 14|12",
+   "adset": "RMK calientes + tibios + video IG 14|12",
+   "daily_budget": 15000
+  },
+  {
+   "campaign": "Scaleum - Laser - ABO 21|11",
+   "adset": "Prueba videos dic 14|12",
+   "daily_budget": 25000
+  },
+  {
+   "campaign": "Scaleum - Laser - ABO 21|11",
+   "adset": "Grupo 2",
+   "daily_budget": 45000
+  }
+ ]
+}

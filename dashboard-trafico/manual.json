@@ -1,0 +1,33 @@
+{
+  "_ayuda": "Datos que NO vienen de Meta. Se editan a mano. Lo demás (inversión, chats, costos, anuncios, presupuesto) se actualiza solo cada día.",
+  "titulo": "Así va la pauta de Opérate y Laser House",
+  "op": {
+    "name": "Opérate",
+    "nota": "Solo ~3 de cada 100 chats pagan la valoración: el reto está en cerrar, no en traer gente.",
+    "marks": [["2026-12-10", "Precio \"desde\""], ["2026-12-14", "Estructura nueva"]],
+    "funnel_note": "Semana 24 nov – 1 dic (datos del CRM).",
+    "funnel": [["Chats nuevos", 438], ["Mandan 3+ mensajes", 153], ["Valoración pagada", 13]],
+    "budget_labels": {
+      "Remarketing": "Remarketing",
+      "Prueba videos senos": "Prueba videos senos",
+      "Operate Precio": "Videos con precio",
+      "DM IG": "Instagram Direct",
+      "Test - WP": "Ganadores WhatsApp"
+    },
+    "budget_test": ["Prueba"]
+  },
+  "lh": {
+    "name": "Laser House",
+    "nota": "86 % de los chats recibe el precio y solo 18 % pide los datos de pago: ahí se pierden las agendas.",
+    "marks": [["2026-12-10", "Videos animados"], ["2026-12-13", "Estructura nueva"]],
+    "funnel_note": "Semana 6–12 dic (datos del CRM).",
+    "funnel": [["Tarjetas nuevas", 151], ["Precio enviado", 131], ["Datos de pago", 28], ["Pagó, por agendar", 20], ["Sesión agendada", 19]],
+    "budget_labels": {
+      "DM Instagram": "DM Instagram",
+      "RMK": "Remarketing WhatsApp",
+      "Prueba videos": "Prueba videos",
+      "Grupo 2": "Ganadores (Grupo 2)"
+    },
+    "budget_test": ["Prueba", "DM Instagram"]
+  }
+}

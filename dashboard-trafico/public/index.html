@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tráfico Laser y Opérate</title>
+<meta name="robots" content="noindex,nofollow"><meta name="claude:search" content="Tablero de tráfico de Meta Ads para dos marcas, Opérate y Laser House: inversión, conversaciones de WhatsApp e Instagram, costo por chat día a día, embudo de ventas y cómo está repartido el presupuesto. Se lee como un tablero de agencia con cifras grandes, una gráfica de tendencia y barras.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0f2f52;--ink:#fff;--mute:#9fb6cc;--sky:#8fd3ff;--pink:#ff5c8a;--line:#24486e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:36px 0 18px}
+h1{font-weight:300;font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px}
+h2{font-weight:600;font-size:22px;margin:0 0 6px}
+p{margin:0 0 10px;color:var(--mute);max-width:70ch}
+.tabs{display:flex;gap:8px;margin:18px 0 0;flex-wrap:wrap}
+.tabs button{font:600 16px "Hanken Grotesk";padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--sky);color:#0a2540;border-color:var(--sky)}
+.tabs button:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:22px}
+.k b{display:block;font-weight:300;font-size:clamp(30px,4vw,42px);line-height:1.1}
+.k span{font-size:14px;color:var(--mute)}
+.k i{font-style:normal;font-size:14px;font-weight:600}
+.up{color:var(--pink)}.dn{color:var(--sky)}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+.chart{width:100%;height:320px;display:block}
+.legend{display:flex;gap:18px;font-size:14px;color:var(--mute);flex-wrap:wrap;margin:6px 0 0}
+.legend s{display:inline-block;width:14px;height:4px;margin-right:6px;vertical-align:middle;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:34px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) minmax(0,6.5em);gap:10px;align-items:center;margin:9px 0;font-size:15px}
+.bar{height:22px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar div{height:100%;background:var(--sky)}
+.bar div.hot{background:var(--pink)}
+.row em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+footer{padding:24px 0 40px;font-size:13px;color:var(--mute)}
+@media(prefers-reduced-motion:no-preference){.bar div{transition:width .4s}}
+</style></head><body>
+<header class="w">
+<h1 id="ttl">Así va la pauta de Opérate y Laser House</h1>
+<p id="lead"></p>
+<div class="tabs" role="group" aria-label="Marca">
+<button id="b-op" aria-pressed="true">Opérate</button>
+<button id="b-lh" aria-pressed="false">Laser House</button>
+</div>
+<div class="kpis" id="kpis"></div>
+</header>
+<main class="w">
+<section>
+<h2>Costo por chat, promedio de 7 días</h2>
+<p id="trend"></p>
+<svg class="chart" id="ch" role="img" aria-label="Costo por chat día a día"></svg>
+<div class="legend"><span><s style="background:var(--sky)"></s>Costo por chat (promedio 7 días)</span><span><s style="background:#2f5d8a;height:10px"></s>Chats por día</span><span><s style="background:var(--pink)"></s>Cambio de estructura</span></div>
+</section>
+<section class="grid">
+<div><h2>Embudo</h2><p id="fnote"></p><div id="funnel"></div></div>
+<div><h2>Cómo está repartida la pauta hoy</h2><p id="bnote"></p><div id="budget"></div></div>
+</section>
+<section class="grid">
+<div><h2>Semana a semana</h2><div class="scroll"><table id="weeks"></table></div></div>
+<div><h2>Anuncios que más rinden</h2><p id="adsnote"></p><div id="ads"></div></div>
+</section>
+</main>
+<footer class="w" id="foot">Cargando datos…</footer>
+<script>
+{
+let D;
+const $=s=>document.querySelector(s);
+const m=n=>"$"+Math.round(n).toLocaleString("es-CO");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cur="op";
+const bars=(rows,max,fmt)=>rows.map(r=>`<div class="row"><span>${esc(r[0])}</span><div class="bar"><div class="${r[2]?'hot':''}" style="width:${(r[1]/max*100).toFixed(1)}%"></div></div><em>${fmt(r[1])}</em></div>`).join('');
+function draw(){
+const d=D[cur],svg=$("#ch"),W=svg.clientWidth,H=svg.clientHeight,pl=58,pr=12,pt=20,pb=30;
+const days=d.days,roll=days.map((x,i)=>{let s=0,c=0;for(let j=Math.max(0,i-6);j<=i;j++){s+=days[j][1];c+=days[j][2]}return c?s/c:null});
+const mx=Math.max(...roll.filter(v=>v))*1.15,mc=Math.max(...days.map(x=>x[2]))*1.1;
+const X=i=>pl+i*(W-pl-pr)/(days.length-1),Y=v=>pt+(H-pt-pb)*(1-v/mx),bw=Math.max(3,(W-pl-pr)/days.length*0.6);
+let g="";
+for(let t=0;t<=4;t++){const v=mx*t/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#24486e"/><text x="${pl-8}" y="${Y(v)+4}" fill="#9fb6cc" font-size="12" text-anchor="end">${m(v)}</text>`}
+days.forEach((x,i)=>{const h=(H-pt-pb)*x[2]/mc;g+=`<rect x="${X(i)-bw/2}" y="${H-pb-h}" width="${bw}" height="${h}" fill="#2f5d8a"><title>${x[0]}: ${x[2]} chats</title></rect>`;if(i%5==0||i==days.length-1)g+=`<text x="${X(i)}" y="${H-10}" fill="#9fb6cc" font-size="12" text-anchor="${i==days.length-1?'end':i==0?'start':'middle'}">${x[0].split('-').reverse().join('/')}</text>`});
+d.marks.forEach(mk=>{const i=days.findIndex(x=>x[0]==mk[0]);if(i>=0)g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${pt}" y2="${H-pb}" stroke="#ff5c8a" stroke-dasharray="4 4"/><text x="${X(i)-4}" y="${pt+12}" fill="#ff5c8a" font-size="12" text-anchor="end">${esc(mk[1])}</text>`});
+let p="";roll.forEach((v,i)=>{if(v)p+=(p?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1)});
+g+=`<path d="${p}" fill="none" stroke="#8fd3ff" stroke-width="3"/>`;
+const li=roll.length-1;g+=`<circle cx="${X(li)}" cy="${Y(roll[li])}" r="5" fill="#8fd3ff"/><text x="${X(li)-8}" y="${Y(roll[li])-10}" fill="#fff" font-size="13" font-weight="600" text-anchor="end">${m(roll[li])}</text>`;
+svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=g;}
+function render(){
+const d=D[cur];
+$("#lead").textContent=d.lead;$("#trend").textContent=d.trend;$("#fnote").textContent=d.fnote;$("#bnote").textContent=d.bnote;
+$("#kpis").innerHTML=d.k.map(k=>`<div class="k"><b>${esc(k[0])}</b><span>${esc(k[1])}</span>${k[2]?`<br><i class="${k[3]}">${esc(k[2])}</i>`:''}</div>`).join('');
+$("#funnel").innerHTML=bars(d.funnel.map((r,i)=>[r[0],r[1],i==d.funnel.length-1]),d.funnel[0][1],v=>v.toLocaleString("es-CO"));
+$("#budget").innerHTML=bars(d.budget,Math.max(...d.budget.map(b=>b[1])),m);$("#adsnote").textContent=d.ads_note||"";
+$("#ads").innerHTML=bars(d.ads,Math.max(...d.ads.map(a=>a[1])),m);
+$("#weeks").innerHTML=`<thead><tr><th>Semana</th><th>Inversión</th><th>Chats</th><th>Costo/chat</th></tr></thead><tbody>`+d.weeks.map(w=>`<tr><td>${esc(w[0])}</td><td>${m(w[1])}</td><td>${w[2]??'—'}</td><td>${w[2]?m(w[1]/w[2]):'—'}</td></tr>`).join('')+`</tbody>`+(d.wnote?`<caption class="note" style="caption-side:bottom;text-align:left">${esc(d.wnote)}</caption>`:'');
+["op","lh"].forEach(k=>$("#b-"+k).setAttribute("aria-pressed",k==cur));
+draw();}
+$("#b-op").addEventListener("click",()=>{cur="op";render()});
+$("#b-lh").addEventListener("click",()=>{cur="lh";render()});
+(window.__DATA__?Promise.resolve(window.__DATA__):fetch("data.json",{cache:"no-store"}).then(r=>r.json())).then(j=>{D=j;if(j.titulo)$("#ttl").textContent=j.titulo;$("#foot").textContent=j.footer||"";render();new ResizeObserver(()=>D&&draw()).observe($("#ch"));}).catch(()=>{$("#foot").textContent="No se pudieron cargar los datos. Recarga la página."});
+}
+</script>
+</body></html>

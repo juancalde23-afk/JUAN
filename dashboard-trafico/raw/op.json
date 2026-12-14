@@ -1,0 +1,302 @@
+{
+ "account_id": "370928682396099",
+ "fetched": "2026-12-14",
+ "daily": [
+  {
+   "date": "2026-11-01",
+   "spend": 522102,
+   "chats": 17
+  },
+  {
+   "date": "2026-11-02",
+   "spend": 320575,
+   "chats": 16
+  },
+  {
+   "date": "2026-11-03",
+   "spend": 225633,
+   "chats": 19
+  },
+  {
+   "date": "2026-11-04",
+   "spend": 213395,
+   "chats": 16
+  },
+  {
+   "date": "2026-11-05",
+   "spend": 200931,
+   "chats": 41
+  },
+  {
+   "date": "2026-11-06",
+   "spend": 182393,
+   "chats": 54
+  },
+  {
+   "date": "2026-11-07",
+   "spend": 59016,
+   "chats": 15
+  },
+  {
+   "date": "2026-11-08",
+   "spend": 0,
+   "chats": 1
+  },
+  {
+   "date": "2026-11-09",
+   "spend": 0,
+   "chats": 1
+  },
+  {
+   "date": "2026-11-10",
+   "spend": 0,
+   "chats": 2
+  },
+  {
+   "date": "2026-11-11",
+   "spend": 0,
+   "chats": 1
+  },
+  {
+   "date": "2026-11-12",
+   "spend": 0,
+   "chats": 1
+  },
+  {
+   "date": "2026-11-13",
+   "spend": 27670,
+   "chats": 7
+  },
+  {
+   "date": "2026-11-14",
+   "spend": 44167,
+   "chats": 12
+  },
+  {
+   "date": "2026-11-18",
+   "spend": 87027,
+   "chats": 46
+  },
+  {
+   "date": "2026-11-19",
+   "spend": 87445,
+   "chats": 53
+  },
+  {
+   "date": "2026-11-20",
+   "spend": 87403,
+   "chats": 139
+  },
+  {
+   "date": "2026-11-21",
+   "spend": 86416,
+   "chats": 119
+  },
+  {
+   "date": "2026-11-22",
+   "spend": 26480,
+   "chats": 44
+  },
+  {
+   "date": "2026-11-23",
+   "spend": 51389,
+   "chats": 46
+  },
+  {
+   "date": "2026-11-24",
+   "spend": 149860,
+   "chats": 93
+  },
+  {
+   "date": "2026-11-25",
+   "spend": 128602,
+   "chats": 37
+  },
+  {
+   "date": "2026-11-26",
+   "spend": 137956,
+   "chats": 54
+  },
+  {
+   "date": "2026-11-27",
+   "spend": 173822,
+   "chats": 75
+  },
+  {
+   "date": "2026-11-28",
+   "spend": 73433,
+   "chats": 19
+  },
+  {
+   "date": "2026-11-30",
+   "spend": 235837,
+   "chats": 50
+  },
+  {
+   "date": "2026-12-01",
+   "spend": 247522,
+   "chats": 68
+  },
+  {
+   "date": "2026-12-02",
+   "spend": 147495,
+   "chats": 63
+  },
+  {
+   "date": "2026-12-03",
+   "spend": 161110,
+   "chats": 78
+  },
+  {
+   "date": "2026-12-04",
+   "spend": 108740,
+   "chats": 49
+  },
+  {
+   "date": "2026-12-05",
+   "spend": 97199,
+   "chats": 40
+  },
+  {
+   "date": "2026-12-06",
+   "spend": 192168,
+   "chats": 95
+  },
+  {
+   "date": "2026-12-07",
+   "spend": 142059,
+   "chats": 58
+  },
+  {
+   "date": "2026-12-08",
+   "spend": 122693,
+   "chats": 67
+  },
+  {
+   "date": "2026-12-09",
+   "spend": 129416,
+   "chats": 59
+  },
+  {
+   "date": "2026-12-10",
+   "spend": 136454,
+   "chats": 60
+  },
+  {
+   "date": "2026-12-11",
+   "spend": 102864,
+   "chats": 52
+  },
+  {
+   "date": "2026-12-12",
+   "spend": 111000,
+   "chats": 40
+  },
+  {
+   "date": "2026-12-13",
+   "spend": 122791,
+   "chats": 58
+  }
+ ],
+ "ads": [
+  {
+   "name": "ope - ad - 5",
+   "status": "PAUSED",
+   "spend": 914851,
+   "chats": 478
+  },
+  {
+   "name": "ope - ad - 5",
+   "status": "ACTIVE",
+   "spend": 745335,
+   "chats": 216
+  },
+  {
+   "name": "ope_5_precio",
+   "status": "PAUSED",
+   "spend": 353996,
+   "chats": 167
+  },
+  {
+   "name": "ope - ad - 3",
+   "status": "PAUSED",
+   "spend": 323878,
+   "chats": 430
+  },
+  {
+   "name": "ope - ad - 5 · desde 10|12",
+   "status": "ACTIVE",
+   "spend": 308985,
+   "chats": 129
+  },
+  {
+   "name": "Promoción Black Operate_ Implantes 605 cc",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 75609,
+   "chats": 12
+  },
+  {
+   "name": "ope_5_precio · desde 10|12",
+   "status": "ACTIVE",
+   "spend": 69346,
+   "chats": 33
+  },
+  {
+   "name": "ope - ad - 1",
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 59023,
+   "chats": 7
+  },
+  {
+   "name": "ope - ad - 4",
+   "status": "ACTIVE",
+   "spend": 42297,
+   "chats": 4
+  },
+  {
+   "name": "ope - ad - 2",
+   "status": "PAUSED",
+   "spend": 42137,
+   "chats": 10
+  },
+  {
+   "name": "ope_6_precio",
+   "status": "PAUSED",
+   "spend": 38687,
+   "chats": 18
+  },
+  {
+   "name": "ope_4_precio · desde 10|12",
+   "status": "ACTIVE",
+   "spend": 33165,
+   "chats": 19
+  }
+ ],
+ "budgets": [
+  {
+   "campaign": "Scaleum - Operate - Remarketing - WP - CBO 14|12",
+   "adset": null,
+   "daily_budget": 30000
+  },
+  {
+   "campaign": "Scaleum - Operate - Prueba videos senos - WP - ABO 14|12",
+   "adset": "Videos senos Manu · mujeres Valle de Aburrá",
+   "daily_budget": 25000
+  },
+  {
+   "campaign": "Scaleum - Operate Precio - WP - CBO 25|11 - Copia",
+   "adset": null,
+   "daily_budget": 30000
+  },
+  {
+   "campaign": "Scaleum  - Operate - DM IG - CBO 24|11",
+   "adset": null,
+   "daily_budget": 15000
+  },
+  {
+   "campaign": "Scaleum - Test - WP - CBO 13|11",
+   "adset": null,
+   "daily_budget": 50000
+  }
+ ]
+}
