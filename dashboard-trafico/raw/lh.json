@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "daily": [
   {
    "date": "2026-12-01",
@@ -64,21 +64,26 @@
   },
   {
    "date": "2026-12-13",
-   "spend": 105127,
+   "spend": 105449,
    "chats": 23
   },
   {
    "date": "2026-12-14",
-   "spend": 98115,
+   "spend": 98279,
    "chats": 7
+  },
+  {
+   "date": "2026-12-15",
+   "spend": 69982,
+   "chats": 22
   }
  ],
  "ads": [
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
    "status": "ACTIVE",
-   "spend": 314700,
-   "chats": 59
+   "spend": 342067,
+   "chats": 63
   },
   {
    "name": "07 Laser 20|11",
@@ -117,6 +122,12 @@
    "chats": 0
   },
   {
+   "name": "testimonio sigo velluda 15|12",
+   "status": "ACTIVE",
+   "spend": 34148,
+   "chats": 15
+  },
+  {
    "name": "FINAL - Laser House promo",
    "status": "PAUSED",
    "spend": 32799,
@@ -142,6 +153,11 @@
   }
  ],
  "budgets": [
+  {
+   "campaign": "Scaleum - VDO Mujeres - Laser - ABO 16|12",
+   "adset": "Mujeres 18-52 · Medellín 25 km · intereses · videos 16|12",
+   "daily_budget": 30000
+  },
   {
    "campaign": "Scaleum - Abierta WhatsApp - Laser - ABO 15|12",
    "adset": "Abierta mujeres 22-50 · Medellín 25 km 15|12",

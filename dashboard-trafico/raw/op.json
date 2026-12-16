@@ -1,6 +1,6 @@
 {
  "account_id": "370928682396099",
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "daily": [
   {
    "date": "2026-12-01",
@@ -64,21 +64,26 @@
   },
   {
    "date": "2026-12-13",
-   "spend": 125501,
+   "spend": 125579,
    "chats": 58
   },
   {
    "date": "2026-12-14",
-   "spend": 200750,
+   "spend": 202240,
    "chats": 62
+  },
+  {
+   "date": "2026-12-15",
+   "spend": 178372,
+   "chats": 74
   }
  ],
  "ads": [
   {
    "name": "ope - ad - 5",
    "status": "ACTIVE",
-   "spend": 549352,
-   "chats": 167
+   "spend": 567836,
+   "chats": 171
   },
   {
    "name": "ope - ad - 5",
@@ -89,8 +94,8 @@
   {
    "name": "ope - ad - 5 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 377523,
-   "chats": 149
+   "spend": 435282,
+   "chats": 175
   },
   {
    "name": "ope_5_precio",
@@ -101,19 +106,25 @@
   {
    "name": "ope_5_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 92702,
-   "chats": 44
-  },
-  {
-   "name": "ope_4_precio · desde 10|12",
-   "status": "ACTIVE",
-   "spend": 48314,
-   "chats": 26
+   "spend": 110447,
+   "chats": 56
   },
   {
    "name": "RMK · ope-ad-5 · valor exacto",
    "status": "ACTIVE",
-   "spend": 41246,
+   "spend": 74997,
+   "chats": 25
+  },
+  {
+   "name": "ope_4_precio · desde 10|12",
+   "status": "ACTIVE",
+   "spend": 68670,
+   "chats": 36
+  },
+  {
+   "name": "Senos 2 · precio muy bajo · qué incluye",
+   "status": "ACTIVE",
+   "spend": 41237,
    "chats": 9
   },
   {
@@ -125,7 +136,7 @@
   {
    "name": "ope - ad - 4",
    "status": "ACTIVE",
-   "spend": 28093,
+   "spend": 29090,
    "chats": 2
   },
   {
@@ -142,11 +153,6 @@
    "daily_budget": 30000
   },
   {
-   "campaign": "Scaleum - Operate - Prueba videos senos - WP - ABO 14|12",
-   "adset": "Videos senos Manu · mujeres Valle de Aburrá",
-   "daily_budget": 25000
-  },
-  {
    "campaign": "Scaleum - Operate Precio - WP - CBO 25|11 - Copia",
    "adset": null,
    "daily_budget": 30000
@@ -160,6 +166,11 @@
    "campaign": "Scaleum - Test - WP - CBO 13|11",
    "adset": null,
    "daily_budget": 50000
+  },
+  {
+   "campaign": "Scaleum - Operate - Prueba videos senos - WP - ABO 14|12",
+   "adset": "Videos senos Manu · mujeres Valle de Aburrá",
+   "daily_budget": 25000
   }
  ]
 }
