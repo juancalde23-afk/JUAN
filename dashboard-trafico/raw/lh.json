@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-16",
+ "fetched": "2026-12-17",
  "daily": [
   {
    "date": "2026-12-01",
@@ -74,15 +74,20 @@
   },
   {
    "date": "2026-12-15",
-   "spend": 69982,
+   "spend": 70074,
    "chats": 22
+  },
+  {
+   "date": "2026-12-16",
+   "spend": 100907,
+   "chats": 16
   }
  ],
  "ads": [
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
    "status": "ACTIVE",
-   "spend": 342067,
+   "spend": 360916,
    "chats": 63
   },
   {
@@ -104,6 +109,12 @@
    "chats": 27
   },
   {
+   "name": "testimonio sigo velluda 15|12",
+   "status": "ACTIVE",
+   "spend": 77812,
+   "chats": 25
+  },
+  {
    "name": "11 Laser Navidad",
    "status": "CAMPAIGN_PAUSED",
    "spend": 53770,
@@ -122,12 +133,6 @@
    "chats": 0
   },
   {
-   "name": "testimonio sigo velluda 15|12",
-   "status": "ACTIVE",
-   "spend": 34148,
-   "chats": 15
-  },
-  {
    "name": "FINAL - Laser House promo",
    "status": "PAUSED",
    "spend": 32799,
@@ -140,15 +145,15 @@
    "chats": 9
   },
   {
+   "name": "laser-house 1B · precios dic 16|12",
+   "status": "ACTIVE",
+   "spend": 26358,
+   "chats": 6
+  },
+  {
    "name": "por-que-la-cuchilla-te-irrita-la-piel · sin financiación 10|12",
    "status": "CAMPAIGN_PAUSED",
    "spend": 24098,
-   "chats": 4
-  },
-  {
-   "name": "por-que-el-laser-necesita-varias-sesiones",
-   "status": "PAUSED",
-   "spend": 20199,
    "chats": 4
   }
  ],
