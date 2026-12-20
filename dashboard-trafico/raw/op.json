@@ -1,6 +1,6 @@
 {
  "account_id": "370928682396099",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "daily": [
   {
    "date": "2026-12-01",
@@ -84,27 +84,32 @@
   },
   {
    "date": "2026-12-17",
-   "spend": 123468,
+   "spend": 123479,
    "chats": 52
   },
   {
    "date": "2026-12-18",
-   "spend": 132105,
+   "spend": 132767,
    "chats": 57
+  },
+  {
+   "date": "2026-12-19",
+   "spend": 138046,
+   "chats": 58
   }
  ],
  "ads": [
   {
    "name": "ope - ad - 5",
    "status": "ACTIVE",
-   "spend": 604867,
-   "chats": 185
+   "spend": 616055,
+   "chats": 192
   },
   {
    "name": "ope - ad - 5 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 553366,
-   "chats": 231
+   "spend": 596649,
+   "chats": 246
   },
   {
    "name": "ope - ad - 5",
@@ -121,26 +126,26 @@
   {
    "name": "RMK · ope-ad-5 · valor exacto",
    "status": "ACTIVE",
-   "spend": 146536,
-   "chats": 56
+   "spend": 165791,
+   "chats": 61
   },
   {
    "name": "ope_5_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 144074,
-   "chats": 66
+   "spend": 147012,
+   "chats": 68
   },
   {
    "name": "ope_4_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 108707,
-   "chats": 53
+   "spend": 132995,
+   "chats": 67
   },
   {
    "name": "Senos 2 · precio muy bajo · qué incluye",
    "status": "ACTIVE",
-   "spend": 97317,
-   "chats": 24
+   "spend": 112572,
+   "chats": 27
   },
   {
    "name": "Promoción Black Operate_ Implantes 605 cc",
@@ -151,8 +156,14 @@
   {
    "name": "ope - ad - 4",
    "status": "ACTIVE",
-   "spend": 29724,
+   "spend": 29907,
    "chats": 2
+  },
+  {
+   "name": "Senos 3 · mamás después de lactancia",
+   "status": "ACTIVE",
+   "spend": 24091,
+   "chats": 10
   },
   {
    "name": "ope_6_precio",

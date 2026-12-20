@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "daily": [
   {
    "date": "2026-12-01",
@@ -89,16 +89,21 @@
   },
   {
    "date": "2026-12-18",
-   "spend": 195450,
+   "spend": 196032,
    "chats": 36
+  },
+  {
+   "date": "2026-12-19",
+   "spend": 165911,
+   "chats": 28
   }
  ],
  "ads": [
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
    "status": "ACTIVE",
-   "spend": 404432,
-   "chats": 68
+   "spend": 425331,
+   "chats": 69
   },
   {
    "name": "07 Laser 20|11",
@@ -109,14 +114,14 @@
   {
    "name": "adios-cuchilla",
    "status": "ACTIVE",
-   "spend": 231409,
-   "chats": 49
+   "spend": 282202,
+   "chats": 63
   },
   {
    "name": "testimonio sigo velluda 15|12",
    "status": "ACTIVE",
-   "spend": 150288,
-   "chats": 38
+   "spend": 185681,
+   "chats": 41
   },
   {
    "name": "por-que-la-cuchilla-te-irrita-la-piel",
@@ -127,7 +132,7 @@
   {
    "name": "laser-house 1B · precios dic 16|12",
    "status": "ACTIVE",
-   "spend": 53831,
+   "spend": 56178,
    "chats": 8
   },
   {
@@ -143,28 +148,28 @@
    "chats": 9
   },
   {
+   "name": "laser-house 1A · precios dic 16|12",
+   "status": "ACTIVE",
+   "spend": 51344,
+   "chats": 14
+  },
+  {
    "name": "Oferta Black Láser_ Depilación Full Bo",
    "status": "ADSET_PAUSED",
    "spend": 44802,
    "chats": 0
   },
   {
+   "name": "laser-house 5 remarketing bono (v1)",
+   "status": "ACTIVE",
+   "spend": 33100,
+   "chats": 2
+  },
+  {
    "name": "FINAL - Laser House promo",
    "status": "PAUSED",
    "spend": 32799,
    "chats": 5
-  },
-  {
-   "name": "laser-house 1A · precios dic 16|12",
-   "status": "ACTIVE",
-   "spend": 31709,
-   "chats": 9
-  },
-  {
-   "name": "FINAL - Laser House promo · sin financiación 10|12",
-   "status": "CAMPAIGN_PAUSED",
-   "spend": 30155,
-   "chats": 9
   }
  ],
  "budgets": [
