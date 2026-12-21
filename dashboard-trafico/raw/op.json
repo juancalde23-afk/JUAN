@@ -1,6 +1,6 @@
 {
  "account_id": "370928682396099",
- "fetched": "2026-12-20",
+ "fetched": "2026-12-21",
  "daily": [
   {
    "date": "2026-12-01",
@@ -94,22 +94,27 @@
   },
   {
    "date": "2026-12-19",
-   "spend": 138046,
+   "spend": 138372,
    "chats": 58
+  },
+  {
+   "date": "2026-12-20",
+   "spend": 172242,
+   "chats": 61
   }
  ],
  "ads": [
   {
-   "name": "ope - ad - 5",
-   "status": "ACTIVE",
-   "spend": 616055,
-   "chats": 192
-  },
-  {
    "name": "ope - ad - 5 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 596649,
-   "chats": 246
+   "spend": 641435,
+   "chats": 263
+  },
+  {
+   "name": "ope - ad - 5",
+   "status": "ACTIVE",
+   "spend": 634160,
+   "chats": 198
   },
   {
    "name": "ope - ad - 5",
@@ -126,26 +131,32 @@
   {
    "name": "RMK · ope-ad-5 · valor exacto",
    "status": "ACTIVE",
-   "spend": 165791,
-   "chats": 61
-  },
-  {
-   "name": "ope_5_precio · desde 10|12",
-   "status": "ACTIVE",
-   "spend": 147012,
-   "chats": 68
+   "spend": 184643,
+   "chats": 66
   },
   {
    "name": "ope_4_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 132995,
-   "chats": 67
+   "spend": 157788,
+   "chats": 77
+  },
+  {
+   "name": "ope_5_precio · desde 10|12",
+   "status": "ACTIVE",
+   "spend": 155064,
+   "chats": 71
   },
   {
    "name": "Senos 2 · precio muy bajo · qué incluye",
    "status": "ACTIVE",
-   "spend": 112572,
-   "chats": 27
+   "spend": 118826,
+   "chats": 28
+  },
+  {
+   "name": "Senos 3 · mamás después de lactancia",
+   "status": "ACTIVE",
+   "spend": 46877,
+   "chats": 17
   },
   {
    "name": "Promoción Black Operate_ Implantes 605 cc",
@@ -154,22 +165,16 @@
    "chats": 4
   },
   {
+   "name": "RMK · ope-ad-4 · valor exacto",
+   "status": "ACTIVE",
+   "spend": 33463,
+   "chats": 18
+  },
+  {
    "name": "ope - ad - 4",
    "status": "ACTIVE",
-   "spend": 29907,
-   "chats": 2
-  },
-  {
-   "name": "Senos 3 · mamás después de lactancia",
-   "status": "ACTIVE",
-   "spend": 24091,
-   "chats": 10
-  },
-  {
-   "name": "ope_6_precio",
-   "status": "PAUSED",
-   "spend": 22881,
-   "chats": 9
+   "spend": 30417,
+   "chats": 3
   }
  ],
  "budgets": [

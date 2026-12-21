@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-20",
+ "fetched": "2026-12-21",
  "daily": [
   {
    "date": "2026-12-01",
@@ -94,16 +94,27 @@
   },
   {
    "date": "2026-12-19",
-   "spend": 165911,
+   "spend": 166113,
    "chats": 28
+  },
+  {
+   "date": "2026-12-20",
+   "spend": 195546,
+   "chats": 45
   }
  ],
  "ads": [
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
    "status": "ACTIVE",
-   "spend": 425331,
-   "chats": 69
+   "spend": 449555,
+   "chats": 74
+  },
+  {
+   "name": "adios-cuchilla",
+   "status": "ACTIVE",
+   "spend": 317407,
+   "chats": 74
   },
   {
    "name": "07 Laser 20|11",
@@ -112,16 +123,10 @@
    "chats": 60
   },
   {
-   "name": "adios-cuchilla",
-   "status": "ACTIVE",
-   "spend": 282202,
-   "chats": 63
-  },
-  {
    "name": "testimonio sigo velluda 15|12",
    "status": "ACTIVE",
-   "spend": 185681,
-   "chats": 41
+   "spend": 229385,
+   "chats": 53
   },
   {
    "name": "por-que-la-cuchilla-te-irrita-la-piel",
@@ -130,9 +135,15 @@
    "chats": 27
   },
   {
+   "name": "laser-house 1A · precios dic 16|12",
+   "status": "ACTIVE",
+   "spend": 85443,
+   "chats": 22
+  },
+  {
    "name": "laser-house 1B · precios dic 16|12",
    "status": "ACTIVE",
-   "spend": 56178,
+   "spend": 57946,
    "chats": 8
   },
   {
@@ -148,28 +159,22 @@
    "chats": 9
   },
   {
-   "name": "laser-house 1A · precios dic 16|12",
+   "name": "laser-house 5 remarketing bono (v1)",
    "status": "ACTIVE",
-   "spend": 51344,
-   "chats": 14
+   "spend": 50009,
+   "chats": 6
+  },
+  {
+   "name": "laser-house 5 remarketing bono (v1)",
+   "status": "ACTIVE",
+   "spend": 49910,
+   "chats": 6
   },
   {
    "name": "Oferta Black Láser_ Depilación Full Bo",
    "status": "ADSET_PAUSED",
    "spend": 44802,
    "chats": 0
-  },
-  {
-   "name": "laser-house 5 remarketing bono (v1)",
-   "status": "ACTIVE",
-   "spend": 33100,
-   "chats": 2
-  },
-  {
-   "name": "FINAL - Laser House promo",
-   "status": "PAUSED",
-   "spend": 32799,
-   "chats": 5
   }
  ],
  "budgets": [
