@@ -1,6 +1,6 @@
 {
  "account_id": "370928682396099",
- "fetched": "2026-12-22",
+ "fetched": "2026-12-23",
  "daily": [
   {
    "date": "2026-12-01",
@@ -99,27 +99,32 @@
   },
   {
    "date": "2026-12-20",
-   "spend": 173476,
+   "spend": 173542,
    "chats": 61
   },
   {
    "date": "2026-12-21",
-   "spend": 165919,
+   "spend": 166738,
    "chats": 64
+  },
+  {
+   "date": "2026-12-22",
+   "spend": 176078,
+   "chats": 51
   }
  ],
  "ads": [
   {
    "name": "ope - ad - 5 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 660878,
-   "chats": 274
+   "spend": 685844,
+   "chats": 276
   },
   {
    "name": "ope - ad - 5",
    "status": "ACTIVE",
-   "spend": 649942,
-   "chats": 203
+   "spend": 667254,
+   "chats": 206
   },
   {
    "name": "ope - ad - 5",
@@ -134,46 +139,46 @@
    "chats": 123
   },
   {
-   "name": "RMK · ope-ad-5 · valor exacto",
-   "status": "ACTIVE",
-   "spend": 195140,
-   "chats": 70
-  },
-  {
    "name": "ope_4_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 182948,
-   "chats": 83
+   "spend": 201135,
+   "chats": 89
+  },
+  {
+   "name": "RMK · ope-ad-5 · valor exacto",
+   "status": "ACTIVE",
+   "spend": 199495,
+   "chats": 72
   },
   {
    "name": "ope_5_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 161610,
-   "chats": 75
+   "spend": 172599,
+   "chats": 78
   },
   {
    "name": "Senos 2 · precio muy bajo · qué incluye",
    "status": "ACTIVE",
-   "spend": 121547,
-   "chats": 29
-  },
-  {
-   "name": "Senos 3 · mamás después de lactancia",
-   "status": "ACTIVE",
-   "spend": 71610,
-   "chats": 22
+   "spend": 125453,
+   "chats": 30
   },
   {
    "name": "ope - ad - 4 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 66277,
-   "chats": 37
+   "spend": 101317,
+   "chats": 53
+  },
+  {
+   "name": "Senos 3 · mamás después de lactancia",
+   "status": "ACTIVE",
+   "spend": 96142,
+   "chats": 31
   },
   {
    "name": "RMK · ope-ad-4 · valor exacto",
    "status": "ACTIVE",
-   "spend": 55430,
-   "chats": 27
+   "spend": 90426,
+   "chats": 36
   },
   {
    "name": "Promoción Black Operate_ Implantes 605 cc",
