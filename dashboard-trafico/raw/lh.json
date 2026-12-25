@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-24",
+ "fetched": "2026-12-25",
  "daily": [
   {
    "date": "2026-12-01",
@@ -109,33 +109,38 @@
   },
   {
    "date": "2026-12-22",
-   "spend": 182449,
+   "spend": 182501,
    "chats": 46
   },
   {
    "date": "2026-12-23",
-   "spend": 156557,
+   "spend": 156856,
    "chats": 32
+  },
+  {
+   "date": "2026-12-24",
+   "spend": 107419,
+   "chats": 26
   }
  ],
  "ads": [
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
    "status": "ACTIVE",
-   "spend": 520191,
-   "chats": 90
+   "spend": 534651,
+   "chats": 94
   },
   {
    "name": "adios-cuchilla",
    "status": "ACTIVE",
-   "spend": 397454,
-   "chats": 91
+   "spend": 421014,
+   "chats": 102
   },
   {
    "name": "testimonio sigo velluda 15|12",
    "status": "ACTIVE",
-   "spend": 343736,
-   "chats": 84
+   "spend": 370793,
+   "chats": 90
   },
   {
    "name": "07 Laser 20|11",
@@ -146,8 +151,8 @@
   {
    "name": "laser-house 1A · precios dic 16|12",
    "status": "ACTIVE",
-   "spend": 159627,
-   "chats": 42
+   "spend": 177364,
+   "chats": 43
   },
   {
    "name": "por-que-la-cuchilla-te-irrita-la-piel",
@@ -158,19 +163,19 @@
   {
    "name": "laser-house 5 remarketing bono (v1)",
    "status": "ACTIVE",
-   "spend": 94905,
-   "chats": 18
+   "spend": 111283,
+   "chats": 22
   },
   {
    "name": "laser-house 5 remarketing bono (v1)",
-   "status": "ACTIVE",
-   "spend": 87843,
+   "status": "CAMPAIGN_PAUSED",
+   "spend": 89713,
    "chats": 13
   },
   {
    "name": "laser-house 1B · precios dic 16|12",
-   "status": "ACTIVE",
-   "spend": 65019,
+   "status": "PAUSED",
+   "spend": 65216,
    "chats": 10
   },
   {
@@ -194,19 +199,14 @@
  ],
  "budgets": [
   {
-   "campaign": "Scaleum | VDO Remarketing | 17|12",
-   "adset": null,
-   "daily_budget": 20000
-  },
-  {
    "campaign": "Scaleum | VDO Remarketing Abierto | 17|12",
    "adset": null,
-   "daily_budget": 20000
+   "daily_budget": 14000
   },
   {
    "campaign": "Scaleum - VDO Mujeres - Laser - ABO 16|12",
    "adset": "Mujeres 18-52 · Medellín 25 km · intereses · videos 16|12",
-   "daily_budget": 30000
+   "daily_budget": 25000
   },
   {
    "campaign": "Scaleum - Abierta WhatsApp - Laser - ABO 15|12",
