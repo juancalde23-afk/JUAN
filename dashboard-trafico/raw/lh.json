@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-27",
+ "fetched": "2026-12-28",
  "daily": [
   {
    "date": "2026-12-01",
@@ -129,28 +129,33 @@
   },
   {
    "date": "2026-12-26",
-   "spend": 127633,
+   "spend": 127637,
    "chats": 32
+  },
+  {
+   "date": "2026-12-27",
+   "spend": 179299,
+   "chats": 51
   }
  ],
  "ads": [
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
    "status": "ACTIVE",
-   "spend": 584361,
-   "chats": 99
+   "spend": 612504,
+   "chats": 103
   },
   {
    "name": "adios-cuchilla",
    "status": "ACTIVE",
-   "spend": 486679,
-   "chats": 121
+   "spend": 526613,
+   "chats": 136
   },
   {
    "name": "testimonio sigo velluda 15|12",
    "status": "ACTIVE",
-   "spend": 453783,
-   "chats": 111
+   "spend": 507919,
+   "chats": 126
   },
   {
    "name": "07 Laser 20|11",
@@ -161,14 +166,14 @@
   {
    "name": "laser-house 1A · precios dic 16|12",
    "status": "ACTIVE",
-   "spend": 228522,
-   "chats": 50
+   "spend": 259573,
+   "chats": 59
   },
   {
    "name": "laser-house 5 remarketing bono (v1)",
    "status": "ACTIVE",
-   "spend": 134163,
-   "chats": 27
+   "spend": 154750,
+   "chats": 33
   },
   {
    "name": "por-que-la-cuchilla-te-irrita-la-piel",
