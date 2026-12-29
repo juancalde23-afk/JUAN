@@ -1,6 +1,6 @@
 {
  "account_id": "370928682396099",
- "fetched": "2026-12-28",
+ "fetched": "2026-12-29",
  "daily": [
   {
    "date": "2026-12-01",
@@ -129,27 +129,32 @@
   },
   {
    "date": "2026-12-26",
-   "spend": 131737,
+   "spend": 131738,
    "chats": 73
   },
   {
    "date": "2026-12-27",
-   "spend": 205322,
+   "spend": 206386,
    "chats": 108
+  },
+  {
+   "date": "2026-12-28",
+   "spend": 184755,
+   "chats": 103
   }
  ],
  "ads": [
   {
    "name": "ope - ad - 5",
    "status": "ACTIVE",
-   "spend": 736630,
-   "chats": 236
+   "spend": 754439,
+   "chats": 245
   },
   {
    "name": "ope - ad - 5 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 723862,
-   "chats": 293
+   "spend": 736227,
+   "chats": 298
   },
   {
    "name": "ope - ad - 5",
@@ -160,20 +165,26 @@
   {
    "name": "ope - ad - 4 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 310192,
-   "chats": 186
-  },
-  {
-   "name": "ope_4_precio · desde 10|12",
-   "status": "ACTIVE",
-   "spend": 270017,
-   "chats": 126
+   "spend": 358161,
+   "chats": 226
   },
   {
    "name": "RMK · ope-ad-5 · valor exacto",
    "status": "ACTIVE",
-   "spend": 268537,
-   "chats": 101
+   "spend": 292602,
+   "chats": 115
+  },
+  {
+   "name": "ope_5_precio · desde 10|12",
+   "status": "ACTIVE",
+   "spend": 283322,
+   "chats": 124
+  },
+  {
+   "name": "ope_4_precio · desde 10|12",
+   "status": "ACTIVE",
+   "spend": 272928,
+   "chats": 126
   },
   {
    "name": "ope_5_precio",
@@ -182,27 +193,21 @@
    "chats": 123
   },
   {
-   "name": "ope_5_precio · desde 10|12",
-   "status": "ACTIVE",
-   "spend": 250764,
-   "chats": 109
-  },
-  {
    "name": "Senos 3 · mamás después de lactancia",
    "status": "ACTIVE",
-   "spend": 188696,
-   "chats": 66
+   "spend": 211508,
+   "chats": 79
   },
   {
    "name": "RMK · ope-ad-4 · valor exacto",
    "status": "ACTIVE",
-   "spend": 168254,
-   "chats": 68
+   "spend": 181331,
+   "chats": 73
   },
   {
    "name": "Senos 2 · precio muy bajo · qué incluye",
    "status": "ACTIVE",
-   "spend": 138834,
+   "spend": 140992,
    "chats": 35
   },
   {
