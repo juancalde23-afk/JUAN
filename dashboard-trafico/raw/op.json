@@ -1,6 +1,6 @@
 {
  "account_id": "370928682396099",
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "daily": [
   {
    "date": "2026-12-01",
@@ -134,27 +134,32 @@
   },
   {
    "date": "2026-12-27",
-   "spend": 206386,
+   "spend": 206471,
    "chats": 108
   },
   {
    "date": "2026-12-28",
-   "spend": 184755,
+   "spend": 185667,
    "chats": 103
+  },
+  {
+   "date": "2026-12-29",
+   "spend": 159590,
+   "chats": 101
   }
  ],
  "ads": [
   {
    "name": "ope - ad - 5",
    "status": "ACTIVE",
-   "spend": 754439,
-   "chats": 245
+   "spend": 771159,
+   "chats": 255
   },
   {
    "name": "ope - ad - 5 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 736227,
-   "chats": 298
+   "spend": 751180,
+   "chats": 304
   },
   {
    "name": "ope - ad - 5",
@@ -165,26 +170,26 @@
   {
    "name": "ope - ad - 4 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 358161,
-   "chats": 226
+   "spend": 394648,
+   "chats": 254
   },
   {
    "name": "RMK · ope-ad-5 · valor exacto",
    "status": "ACTIVE",
-   "spend": 292602,
-   "chats": 115
+   "spend": 316901,
+   "chats": 125
   },
   {
    "name": "ope_5_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 283322,
-   "chats": 124
+   "spend": 312593,
+   "chats": 150
   },
   {
    "name": "ope_4_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 272928,
-   "chats": 126
+   "spend": 275662,
+   "chats": 127
   },
   {
    "name": "ope_5_precio",
@@ -195,26 +200,26 @@
   {
    "name": "Senos 3 · mamás después de lactancia",
    "status": "ACTIVE",
-   "spend": 211508,
-   "chats": 79
+   "spend": 232072,
+   "chats": 88
   },
   {
    "name": "RMK · ope-ad-4 · valor exacto",
    "status": "ACTIVE",
-   "spend": 181331,
-   "chats": 73
+   "spend": 188231,
+   "chats": 77
   },
   {
    "name": "Senos 2 · precio muy bajo · qué incluye",
    "status": "ACTIVE",
-   "spend": 140992,
-   "chats": 35
+   "spend": 142542,
+   "chats": 36
   },
   {
-   "name": "Promoción Black Operate_ Implantes 605 cc",
-   "status": "CAMPAIGN_PAUSED",
-   "spend": 35975,
-   "chats": 4
+   "name": "ope - ad - 4",
+   "status": "ACTIVE",
+   "spend": 36184,
+   "chats": 9
   }
  ],
  "budgets": [
