@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "daily": [
   {
    "date": "2026-12-01",
@@ -139,39 +139,44 @@
   },
   {
    "date": "2026-12-28",
-   "spend": 166922,
+   "spend": 167060,
    "chats": 46
   },
   {
    "date": "2026-12-29",
-   "spend": 138607,
+   "spend": 138693,
    "chats": 37
+  },
+  {
+   "date": "2026-12-30",
+   "spend": 103818,
+   "chats": 32
   }
  ],
  "ads": [
   {
    "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
    "status": "ACTIVE",
-   "spend": 644459,
-   "chats": 107
+   "spend": 654799,
+   "chats": 112
   },
   {
    "name": "testimonio sigo velluda 15|12",
    "status": "ACTIVE",
-   "spend": 613992,
-   "chats": 153
+   "spend": 648628,
+   "chats": 162
   },
   {
    "name": "adios-cuchilla",
    "status": "ACTIVE",
-   "spend": 589558,
-   "chats": 162
+   "spend": 610147,
+   "chats": 170
   },
   {
    "name": "laser-house 1A · precios dic 16|12",
    "status": "ACTIVE",
-   "spend": 311740,
-   "chats": 75
+   "spend": 331913,
+   "chats": 82
   },
   {
    "name": "07 Laser 20|11",
@@ -182,8 +187,8 @@
   {
    "name": "laser-house 5 remarketing bono (v1)",
    "status": "ACTIVE",
-   "spend": 197969,
-   "chats": 38
+   "spend": 212787,
+   "chats": 41
   },
   {
    "name": "por-que-la-cuchilla-te-irrita-la-piel",
@@ -226,12 +231,12 @@
   {
    "campaign": "Scaleum | VDO Remarketing Abierto | 17|12",
    "adset": null,
-   "daily_budget": 17000
+   "daily_budget": 10000
   },
   {
    "campaign": "Scaleum - VDO Mujeres - Laser - ABO 16|12",
    "adset": "Mujeres 18-52 · Medellín 25 km · intereses · videos 16|12",
-   "daily_budget": 25000
+   "daily_budget": 15000
   },
   {
    "campaign": "Scaleum - Abierta WhatsApp - Laser - ABO 15|12",
@@ -241,7 +246,7 @@
   {
    "campaign": "Scaleum - VDO IA - Laser - CBO 02|11",
    "adset": null,
-   "daily_budget": 30000
+   "daily_budget": 15000
   },
   {
    "campaign": "Scaleum - Laser - ABO 21|11",

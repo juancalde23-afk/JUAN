@@ -1,6 +1,6 @@
 {
  "account_id": "370928682396099",
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "daily": [
   {
    "date": "2026-12-01",
@@ -139,27 +139,32 @@
   },
   {
    "date": "2026-12-28",
-   "spend": 185667,
+   "spend": 185690,
    "chats": 103
   },
   {
    "date": "2026-12-29",
-   "spend": 159590,
+   "spend": 160088,
    "chats": 101
+  },
+  {
+   "date": "2026-12-30",
+   "spend": 118919,
+   "chats": 84
   }
  ],
  "ads": [
   {
    "name": "ope - ad - 5",
    "status": "ACTIVE",
-   "spend": 771159,
-   "chats": 255
+   "spend": 781554,
+   "chats": 258
   },
   {
    "name": "ope - ad - 5 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 751180,
-   "chats": 304
+   "spend": 760171,
+   "chats": 309
   },
   {
    "name": "ope - ad - 5",
@@ -170,26 +175,26 @@
   {
    "name": "ope - ad - 4 · desde 10|12",
    "status": "ACTIVE",
-   "spend": 394648,
-   "chats": 254
-  },
-  {
-   "name": "RMK · ope-ad-5 · valor exacto",
-   "status": "ACTIVE",
-   "spend": 316901,
-   "chats": 125
+   "spend": 425932,
+   "chats": 283
   },
   {
    "name": "ope_5_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 312593,
-   "chats": 150
+   "spend": 336401,
+   "chats": 166
+  },
+  {
+   "name": "RMK · ope-ad-5 · valor exacto",
+   "status": "ACTIVE",
+   "spend": 330607,
+   "chats": 134
   },
   {
    "name": "ope_4_precio · desde 10|12",
    "status": "ACTIVE",
-   "spend": 275662,
-   "chats": 127
+   "spend": 276956,
+   "chats": 128
   },
   {
    "name": "ope_5_precio",
@@ -200,43 +205,43 @@
   {
    "name": "Senos 3 · mamás después de lactancia",
    "status": "ACTIVE",
-   "spend": 232072,
-   "chats": 88
+   "spend": 245227,
+   "chats": 97
   },
   {
    "name": "RMK · ope-ad-4 · valor exacto",
    "status": "ACTIVE",
-   "spend": 188231,
-   "chats": 77
+   "spend": 195962,
+   "chats": 82
   },
   {
    "name": "Senos 2 · precio muy bajo · qué incluye",
    "status": "ACTIVE",
-   "spend": 142542,
-   "chats": 36
+   "spend": 143877,
+   "chats": 38
   },
   {
-   "name": "ope - ad - 4",
+   "name": "Senos 4 · implantes de más de 10 años",
    "status": "ACTIVE",
-   "spend": 36184,
-   "chats": 9
+   "spend": 37431,
+   "chats": 18
   }
  ],
  "budgets": [
   {
    "campaign": "Scaleum - Operate - Remarketing - WP - CBO 14|12",
    "adset": null,
-   "daily_budget": 30000
+   "daily_budget": 20000
   },
   {
    "campaign": "Scaleum - Operate - Prueba videos senos - WP - ABO 14|12",
    "adset": "Videos senos Manu · mujeres Valle de Aburrá",
-   "daily_budget": 25000
+   "daily_budget": 15000
   },
   {
    "campaign": "Scaleum - Operate Precio - WP - CBO 25|11 - Copia",
    "adset": null,
-   "daily_budget": 30000
+   "daily_budget": 20000
   },
   {
    "campaign": "Scaleum  - Operate - DM IG - CBO 24|11",
@@ -246,7 +251,7 @@
   {
    "campaign": "Scaleum - Test - WP - CBO 13|11",
    "adset": null,
-   "daily_budget": 50000
+   "daily_budget": 35000
   }
  ]
 }
