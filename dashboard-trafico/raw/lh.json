@@ -1,6 +1,6 @@
 {
  "account_id": "317977900636843",
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "daily": [
   {
    "date": "2026-12-01",
@@ -144,39 +144,44 @@
   },
   {
    "date": "2026-12-29",
-   "spend": 138693,
+   "spend": 138703,
    "chats": 37
   },
   {
    "date": "2026-12-30",
-   "spend": 103818,
+   "spend": 103939,
    "chats": 32
+  },
+  {
+   "date": "2026-12-31",
+   "spend": 81581,
+   "chats": 17
   }
  ],
  "ads": [
   {
-   "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
-   "status": "ACTIVE",
-   "spend": 654799,
-   "chats": 112
-  },
-  {
    "name": "testimonio sigo velluda 15|12",
    "status": "ACTIVE",
-   "spend": 648628,
-   "chats": 162
+   "spend": 683214,
+   "chats": 176
+  },
+  {
+   "name": "07 Laser · precios diciembre v2 sin financiación 10|12",
+   "status": "ACTIVE",
+   "spend": 663096,
+   "chats": 112
   },
   {
    "name": "adios-cuchilla",
    "status": "ACTIVE",
-   "spend": 610147,
+   "spend": 621344,
    "chats": 170
   },
   {
    "name": "laser-house 1A · precios dic 16|12",
    "status": "ACTIVE",
-   "spend": 331913,
-   "chats": 82
+   "spend": 342802,
+   "chats": 83
   },
   {
    "name": "07 Laser 20|11",
@@ -187,8 +192,8 @@
   {
    "name": "laser-house 5 remarketing bono (v1)",
    "status": "ACTIVE",
-   "spend": 212787,
-   "chats": 41
+   "spend": 225207,
+   "chats": 43
   },
   {
    "name": "por-que-la-cuchilla-te-irrita-la-piel",
@@ -221,10 +226,10 @@
    "chats": 9
   },
   {
-   "name": "Oferta Black Láser_ Depilación Full Bo",
-   "status": "ADSET_PAUSED",
-   "spend": 44802,
-   "chats": 0
+   "name": "adios-cuchilla · precios dic 14|12",
+   "status": "ACTIVE",
+   "spend": 45833,
+   "chats": 10
   }
  ],
  "budgets": [
@@ -236,7 +241,7 @@
   {
    "campaign": "Scaleum - VDO Mujeres - Laser - ABO 16|12",
    "adset": "Mujeres 18-52 · Medellín 25 km · intereses · videos 16|12",
-   "daily_budget": 15000
+   "daily_budget": 10000
   },
   {
    "campaign": "Scaleum - Abierta WhatsApp - Laser - ABO 15|12",
@@ -246,12 +251,12 @@
   {
    "campaign": "Scaleum - VDO IA - Laser - CBO 02|11",
    "adset": null,
-   "daily_budget": 15000
+   "daily_budget": 10000
   },
   {
    "campaign": "Scaleum - Laser - ABO 21|11",
    "adset": "Grupo 2",
-   "daily_budget": 15000
+   "daily_budget": 10000
   }
  ]
 }
