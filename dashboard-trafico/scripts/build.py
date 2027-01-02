@@ -18,6 +18,8 @@ def fecha(d):
 
 
 def rango(a, b):
+    if a == b:
+        return fecha(a)
     if a.month == b.month:
         return f"{a.day}–{b.day} {MESES[b.month - 1]}"
     return f"{fecha(a)} – {fecha(b)}"
@@ -63,7 +65,10 @@ def build_brand(raw, man):
         days.append([d.strftime("%m-%d"), sp, ch])
 
     s30, c30 = window(end, n)
-    s7, c7 = window(end, 7)
+    # Últimos 7 días sin salirse del mes: los primeros 6 días del mes la ventana es más corta
+    n7 = min(7, n)
+    ini7 = end - timedelta(days=n7 - 1)
+    s7, c7 = window(end, n7)
     # Comparación solo dentro del mes: últimos 7 días vs los días anteriores del mes
     prev_end = end - timedelta(days=7)
     prev_n = (prev_end - start).days + 1
@@ -95,9 +100,9 @@ def build_brand(raw, man):
         [pesos(cpc30), f"Costo por chat {mes}"],
     ]
     if delta is None:
-        k.append([pesos(cpc7), f"Costo por chat {rango(end - timedelta(days=6), end)}"])
+        k.append([pesos(cpc7), f"Costo por chat {rango(ini7, end)}"])
     else:
-        k.append([pesos(cpc7), f"Costo por chat {rango(end - timedelta(days=6), end)}",
+        k.append([pesos(cpc7), f"Costo por chat {rango(ini7, end)}",
                   f"{'+' if delta >= 0 else '−'}{abs(round(delta))} % vs {rango(start, prev_end)}",
                   "up" if delta >= 0 else "dn"])
     k.append([pesos(total_budget), "Presupuesto diario activo hoy"])
